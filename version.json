@@ -1,6 +1,6 @@
 {
   "versionCode": 1131,
   "versionName": "1.131",
-  "apk": "https://github.com/again-app/releases/latest/download/AGAIN.apk",
+  "apk": "https://github.com/again-app/again/releases/latest/download/AGAIN.apk",
   "notes": "إزالة الدالة القديمة لتكبير الصور، فتُرسل الصورة بجودتها الأصلية دون أي تغيير في الأبعاد."
 }
