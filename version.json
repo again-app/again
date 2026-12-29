@@ -1,6 +1,6 @@
 {
-  "versionCode": 1131,
-  "versionName": "1.131",
+  "versionCode": 1133,
+  "versionName": "1.133",
   "apk": "https://github.com/again-app/again/releases/latest/download/AGAIN.apk",
-  "notes": "إزالة الدالة القديمة لتكبير الصور، فتُرسل الصورة بجودتها الأصلية دون أي تغيير في الأبعاد."
+  "notes": "إصلاح إرفاق صور التصويت في المسبك|التحديث من داخل التطبيق مباشرة|نصوص التطبيق بالعربية الفصحى"
 }
