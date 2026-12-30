@@ -1,6 +1,6 @@
 {
-  "versionCode": 1146,
-  "versionName": "1.146",
+  "versionCode": 1147,
+  "versionName": "1.147",
   "apk": "https://github.com/again-app/again/releases/latest/download/AGAIN.apk",
-  "notes": "سرعة شات المسبك: الرد بقى أسرع بكتير، والكلام بيظهر وهو بيتكتب."
+  "notes": "إصلاح قراءة الصور في المسبك: دقة كاملة لكل صورة، وكل صورة بتتقري لوحدها."
 }
