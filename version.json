@@ -1,6 +1,6 @@
 {
-  "versionCode": 1147,
-  "versionName": "1.147",
+  "versionCode": 1148,
+  "versionName": "1.148",
   "apk": "https://github.com/again-app/again/releases/latest/download/AGAIN.apk",
-  "notes": "إصلاح قراءة الصور في المسبك: دقة كاملة لكل صورة، وكل صورة بتتقري لوحدها."
+  "notes": "إصلاح قراءة الصور: مفيش تعليق على «استني»، إعادة محاولة واحدة واضحة، وعدّاد أسماء لكل صورة."
 }
