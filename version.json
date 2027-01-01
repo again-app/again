@@ -1,6 +1,1 @@
-{
-  "versionCode": 1159,
-  "versionName": "1.159",
-  "notes": "تصحيح في تاب الأجناد: Full T11 بقى معناه التلات أنواع ١١ بالظبط، فاللي عنده T12 في نوع أو اتنين بقى يظهر في مجموعته الصح بدل ما يتشال في Full T11.",
-  "apk": "https://github.com/again-app/again/releases/latest/download/AGAIN.apk"
-}
+{"versionCode":1161,"versionName":"1.161","notes":"تاب الأجناد بقى يشتغل على أي تحالف (تكتب الوسم والولاية، وNEX هو الافتراضي)، وزرار النسخ بقى يطلع اسم المجموعة وتحته الأسماء بين قوسين.","apk":"https://github.com/again-app/again/releases/latest/download/AGAIN.apk"}
