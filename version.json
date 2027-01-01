@@ -1,6 +1,6 @@
 {
-  "versionCode": 1158,
-  "versionName": "1.158",
-  "notes": "تاب الأجناد بقى خمس مجموعات منفصلة بدون تكرار: Full T12، Full T11، مشاة ورماة T12، مشاة T12 بس، رماة T12 بس — وكل مجموعة ليها زرار نسخ بياخد أسماءها جاهزة.",
+  "versionCode": 1159,
+  "versionName": "1.159",
+  "notes": "تصحيح في تاب الأجناد: Full T11 بقى معناه التلات أنواع ١١ بالظبط، فاللي عنده T12 في نوع أو اتنين بقى يظهر في مجموعته الصح بدل ما يتشال في Full T11.",
   "apk": "https://github.com/again-app/again/releases/latest/download/AGAIN.apk"
 }
